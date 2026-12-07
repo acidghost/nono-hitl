@@ -1,5 +1,5 @@
 [tools]
-biome = "2.6.8"
+biome = "2.6.9"
 bun = "1.4.5"
 go = "1.27.4"
 golangci-lint = "2.15.0"
